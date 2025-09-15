@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Shubham Tidke - Portfolio</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+  <script src="./assets/js/main.js"></script>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<!-- <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"> -->
+
+
+  <link rel="stylesheet" href="./main.css">
+
+  <style>
+    :root {
+      --primary-color: #149ddd;
+      --secondary-color: #173b6c;
+      --text-color: #272829;
+      --background-light: #f5f8fd;
+      --background-dark: #040b14;
+      --white: #fff;
+      --light-gray: #eaeaea;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Open Sans", sans-serif;
+      color: var(--text-color);
+      background-color: var(--white);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: "Raleway", sans-serif;
+      margin-bottom: 20px;
+      color: var(--secondary-color);
+    }
+
+    a {
+      color: var(--primary-color);
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      color: #0b7db1;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 60px 0;
+      overflow: hidden;
+    }
+
+    .section-title {
+      text-align: center;
+      padding-bottom: 30px;
+    }
+
+    .section-title h2 {
+      font-size: 32px;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      position: relative;
+    }
+
+    .section-title h2::after {
+      content: '';
+      position: absolute;
+      display: block;
+      width: 50px;
+      height: 3px;
+      background: var(--primary-color);
+      bottom: 0;
+      left: calc(50% - 25px);
+    }
+
+    .container {
+      width: 100%;
+      padding-right: 15px;
+      padding-left: 15px;
+      margin-right: auto;
+      margin-left: auto;
+    }
+
+    @media (min-width: 576px) {
+      .container {
+        max-width: 540px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        max-width: 720px;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .container {
+        max-width: 960px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .container {
+        max-width: 1140px;
+      }
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      margin-right: -15px;
+      margin-left: -15px;
+    }
+
+    .col-lg-4, .col-lg-6, .col-lg-8, .col-md-6 {
+      position: relative;
+      width: 100%;
+      padding-right: 15px;
+      padding-left: 15px;
+    }
+
+    @media (min-width: 768px) {
+      .col-md-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .col-lg-4 {
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+      }
+      
+      .col-lg-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+      }
+      
+      .col-lg-8 {
+        flex: 0 0 66.666667%;
+        max-width: 66.666667%;
+      }
+    }
+
+    /* Header Styles (Now as Top Navigation) */
+    .top-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 70px;
+      background: var(--background-dark);
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .top-header .logo {
+      margin-right: auto;
+    }
+
+    .top-header .sitename {
+      font-size: 24px;
+      margin: 0;
+      padding: 0;
+      line-height: 1;
+      font-weight: 600;
+      color: var(--white);
+    }
+
+    .top-navmenu {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .top-navmenu li {
+      margin: 0 5px;
+    }
+
+    .top-navmenu a {
+      display: flex;
+      align-items: center;
+      color: #a8a9b4;
+      padding: 10px 15px;
+      transition: 0.3s;
+      font-size: 15px;
+      border-radius: 4px;
+    }
+
+    .top-navmenu a i {
+      font-size: 18px;
+      padding-right: 8px;
+      color: #6f7180;
+    }
+
+    .top-navmenu a:hover, .top-navmenu a.active {
+      text-decoration: none;
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .top-navmenu a:hover i, .top-navmenu a.active i {
+      color: var(--primary-color);
+    }
+
+    .mobile-nav-toggle {
+      display: none;
+      color: var(--white);
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* Main Content */
+    .main {
+      margin-top: 70px;
+    }
+
+    /* Hero Section */
+    .hero {
+      width: 100%;
+      height: 100vh;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23040b14'/%3E%3Cpath d='M0 0L100 100' stroke='%23173b6c' stroke-width='1'/%3E%3Cpath d='M100 0L0 100' stroke='%23173b6c' stroke-width='1'/%3E%3C/svg%3E") top center;
+      background-size: cover;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero:before {
+      content: "";
+      background: rgba(4, 11, 20, 0.8);
+      position: absolute;
+      bottom: 0;
+      top: 0;
+      left: 0;
+      right: 0;
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h2 {
+      margin: 0 0 10px 0;
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .hero p {
+      color: var(--white);
+      margin-bottom: 50px;
+      font-size: 26px;
+    }
+
+    .typed {
+      color: var(--primary-color);
+    }
+
+    /* Social Links */
+    .social-links {
+      margin: 20px 0;
+    }
+
+    .social-links a {
+      font-size: 18px;
+      display: inline-block;
+      background: #212431;
+      color: var(--white);
+      line-height: 1;
+      padding: 8px 0;
+      margin-right: 4px;
+      border-radius: 50%;
+      text-align: center;
+      width: 36px;
+      height: 36px;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      background: var(--primary-color);
+      color: var(--white);
+    }
+
+    /* About Section */
+    .about .content h2 {
+      font-weight: 700;
+      font-size: 26px;
+    }
+
+    .about .content ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .about .content ul li {
+      margin-bottom: 20px;
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .about .content ul strong {
+      margin-right: 10px;
+    }
+
+    .about .content ul i {
+      font-size: 16px;
+      margin-right: 5px;
+      color: var(--primary-color);
+      line-height: 0;
+    }
+
+    /* Skills Section */
+    .skills .progress {
+      height: 60px;
+      display: block;
+      background: var(--white);
+      border-radius: 0;
+    }
+
+    .skills .progress .skill {
+      padding: 10px 0;
+      margin: 0;
+      text-transform: uppercase;
+      display: block;
+      font-weight: 600;
+      color: var(--secondary-color);
+    }
+
+    .skills .progress .skill .val {
+      float: right;
+      font-style: normal;
+    }
+
+    .skills .progress-bar-wrap {
+      background: #dce8f8;
+      height: 10px;
+    }
+
+    .skills .progress-bar {
+      width: 1px;
+      height: 10px;
+      transition: .9s;
+      background-color: var(--primary-color);
+    }
+
+    /* Resume Section */
+    .resume .resume-title {
+      font-size: 26px;
+      font-weight: 700;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      color: var(--secondary-color);
+    }
+
+    .resume .resume-item {
+      padding: 0 0 20px 20px;
+      margin-top: -2px;
+      border-left: 2px solid var(--primary-color);
+      position: relative;
+    }
+
+    .resume .resume-item h4 {
+      line-height: 18px;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--secondary-color);
+      margin-bottom: 10px;
+    }
+
+    .resume .resume-item h5 {
+      font-size: 16px;
+      background: #f5f8fd;
+      padding: 5px 15px;
+      display: inline-block;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .resume .resume-item::before {
+      content: "";
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      border-radius: 50px;
+      left: -9px;
+      top: 0;
+      background: var(--white);
+      border: 2px solid var(--primary-color);
+    }
+
+    /* Portfolio Section */
+    .portfolio .portfolio-item {
+      margin-bottom: 30px;
+    }
+
+    .portfolio-wrap {
+      transition: 0.3s;
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+      z-index: 1;
+      background: rgba(23, 59, 108, 0.8);
+    }
+
+    .portfolio-wrap::before {
+      content: "";
+      background: rgba(23, 59, 108, 0.8);
+      position: absolute;
+      left: 30px;
+      right: 30px;
+      top: 30px;
+      bottom: 30px;
+      transition: all ease-in-out 0.3s;
+      z-index: 2;
+      opacity: 0;
+    }
+
+    .portfolio-wrap img {
+      transition: all ease-in-out 0.3s;
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .portfolio-wrap:hover::before {
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      opacity: 1;
+    }
+
+    .portfolio-wrap:hover img {
+      transform: scale(1.1);
+    }
+
+    .portfolio-info {
+      opacity: 0;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      text-align: center;
+      z-index: 3;
+      transition: all ease-in-out 0.3s;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .portfolio-wrap:hover .portfolio-info {
+      opacity: 1;
+    }
+
+    .portfolio-info h4 {
+      font-size: 20px;
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    .portfolio-info p {
+      color: var(--white);
+      font-size: 14px;
+      text-transform: uppercase;
+      padding: 0;
+      margin: 0;
+    }
+
+    /* Services Section */
+    .services .icon-box {
+      text-align: center;
+      padding: 70px 20px;
+      transition: all ease-in-out 0.3s;
+      background: var(--white);
+      box-shadow: 0px 5px 90px 0px rgba(0, 0, 0, 0.1);
+      border-radius: 18px;
+    }
+
+    .services .icon-box .icon {
+      margin: 0 auto;
+      width: 100px;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: ease-in-out 0.3s;
+      position: relative;
+    }
+
+    .services .icon-box .icon i {
+      font-size: 36px;
+      transition: 0.5s;
+      position: relative;
+    }
+
+    .services .icon-box .icon svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+
+    .services .icon-box .icon svg path {
+      transition: 0.5s;
+      fill: #f5f5f5;
+    }
+
+    .services .icon-box h4 {
+      font-weight: 600;
+      margin: 10px 0 15px 0;
+      font-size: 22px;
+    }
+
+    .services .icon-box h4 a {
+      color: var(--secondary-color);
+      transition: ease-in-out 0.3s;
+    }
+
+    .services .icon-box p {
+      line-height: 24px;
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+
+    .services .icon-box:hover {
+      border-color: var(--white);
+      box-shadow: 0px 0 35px 0 rgba(0, 0, 0, 0.08);
+    }
+
+    .services .iconbox-blue i {
+      color: #47aeff;
+    }
+
+    .services .iconbox-orange i {
+      color: #ffa76e;
+    }
+
+    .services .iconbox-pink i {
+      color: #e80368;
+    }
+
+    .services .iconbox-yellow i {
+      color: #ffbb2c;
+    }
+
+    .services .iconbox-red i {
+      color: #ff5828;
+    }
+
+    .services .iconbox-teal i {
+      color: #11dbcf;
+    }
+
+    /* Contact Section */
+    .contact .info {
+      padding: 30px;
+      background: var(--white);
+      width: 100%;
+      box-shadow: 0 0 24px 0 rgba(0, 0, 0, 0.1);
+    }
+
+    .contact .info i {
+      font-size: 20px;
+      color: var(--primary-color);
+      float: left;
+      width: 44px;
+      height: 44px;
+      background: #dff3fc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50px;
+      transition: all 0.3s ease-in-out;
+      margin-right: 15px;
+    }
+
+    .contact .info h4 {
+      padding: 0 0 0 60px;
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--secondary-color);
+    }
+
+    .contact .info p {
+      padding: 0 0 0 60px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: #5c5c5c;
+    }
+
+    .contact .info .email p {
+      padding-top: 5px;
+    }
+
+    .contact .php-email-form {
+      width: 100%;
+      padding: 30px;
+      background: var(--white);
+      box-shadow: 0 0 24px 0 rgba(0, 0, 0, 0.12);
+    }
+
+    .contact .php-email-form .form-group {
+      padding-bottom: 8px;
+    }
+
+    .contact .php-email-form label {
+      padding-bottom: 8px;
+    }
+
+    .contact .php-email-form input,
+    .contact .php-email-form textarea {
+      border-radius: 0;
+      box-shadow: none;
+      font-size: 14px;
+      border-radius: 4px;
+    }
+
+    .contact .php-email-form input:focus,
+    .contact .php-email-form textarea:focus {
+      border-color: var(--primary-color);
+    }
+
+    .contact .php-email-form input {
+      height: 44px;
+    }
+
+    .contact .php-email-form textarea {
+      padding: 10px 12px;
+    }
+
+    .contact .php-email-form button[type="submit"] {
+      background: var(--primary-color);
+      border: 0;
+      padding: 10px 24px;
+      color: var(--white);
+      transition: 0.4s;
+      border-radius: 4px;
+    }
+
+    .contact .php-email-form button[type="submit"]:hover {
+      background: #1da1f2;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 30px 0;
+      font-size: 14px;
+      background: var(--background-light);
+      color: var(--text-color);
+    }
+
+    .footer .copyright {
+      text-align: center;
+    }
+
+    .footer .credits {
+      text-align: center;
+      font-size: 13px;
+      color: #555;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .mobile-nav-toggle {
+        display: block;
+      }
+      
+      .top-navmenu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: var(--background-dark);
+        flex-direction: column;
+        padding: 10px 0;
+      }
+      
+      .top-navmenu.active {
+        display: flex;
+      }
+      
+      .top-navmenu li {
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+  <!-- Top Navigation Header -->
+  <header class="top-header">
+    <a href="index.html" class="logo">
+      <h1 class="sitename">Shubham Tidke</h1>
+    </a>
+    
+    <div class="mobile-nav-toggle">
+      <i class="bi bi-list"></i>
+    </div>
+    
+    <nav>
+      <ul class="top-navmenu">
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li>
+          <a href="./assets/files/Shubham_Tidke.pdf" download>
+            <i class="bi bi-file-earmark-text navicon"></i> Resume
+          </a>
+        </li>
+        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i>Skills</a></li>
+        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Achievements</a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+      <div class="container">
+        <h2>Shubham Tidke</h2>
+        <p>
+          I'm <span class="typed" data-typed-items="Java Developer, Full-Stack Enthusiast, Spring Boot Specialist, Cloud & DevOps Explorer"></span>
+        </p>
+        
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/shubhamtidke" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://github.com/shubh96git" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="https://medium.com/@shubhamtidke96" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-medium"></i>
+          </a>
+        </div>
+
+      </div>
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>About</h2>
+        <p style="text-align: left;">
+          Hi, I'm <strong>Shubham Tidke</strong>, a passionate <strong>Java Backend Developer & Spring Boot Enthusiast</strong> with over 2+ year of experience in building scalable, production-grade applications.  
+          I have hands-on expertise in <strong>Java, Spring Framework, Spring Boot, Hibernate, and RESTful API development</strong>, ensuring robust backend architecture and efficient data handling.  
+          On the frontend, I work with <strong>ReactJS, HTML, CSS, and JavaScript</strong> to create modern, responsive, and user-friendly interfaces.  
+          I am also familiar with <strong>cloud deployment (AWS), containerization (Docker), and orchestration (Kubernetes)</strong>, enabling seamless integration and deployment of applications in real-world environments.  
+          With a strong focus on clean code, performance optimization, and end-to-end project delivery, I strive to create impactful solutions that meet business needs and enhance user experiences.
+        </p>
+
+
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4">
+            <img style="width: 100%; height: 100%;" src="./my-profile-img.jpeg" class="img-fluid" alt="Shubham Tidke">
+          </div>
+          <div class="col-lg-8 content">
+            <h2>Java Backend Developer & Full-Stack Enthusiast</h2>
+            <!-- <p class="fst-italic py-3">
+              Passionate about creating efficient, scalable solutions with clean code and modern technologies.
+            </p> -->
+            <div class="row">
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.shubhamtidke.com</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+91 8668725230</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Pune, India</span></li>
+                </ul>
+              </div>
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B-Tech in Information Technology</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>shubhamtidke96@gmail.com</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Current Role:</strong> <span>Full-Stack Developer (C-DAC, Pune)</span></li>
+                </ul>
+              </div>
+            </div>
+            <p class="py-3">
+              With a strong foundation in Java and Spring Boot, I build robust backend systems that power modern web applications. 
+              My experience spans from developing RESTful APIs to implementing search functionality with Solr and deploying applications 
+              on cloud platforms like AWS. I'm continuously learning and expanding my skill set to include modern frontend technologies 
+              and DevOps practices.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section><!-- /About Section -->
+
+    <section id="services" class="services section">
+    <div class="container section-title" data-aos="fade-up">
+      <h2>Technologies and Skills</h2>
+      <p>
+        Experienced in backend and frontend development with strong expertise in Java, Spring Boot, ReactJS, and modern DevOps tools. Skilled in designing, deploying, and maintaining scalable applications on cloud environments using AWS, Docker, and Kubernetes.
+      </p>
+    </div>
+
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon flex-shrink-0"><i class="bi bi-code-slash"></i></div>
+          <div>
+            <h4 class="title">Backend Development</h4>
+            <p class="description">Java, Spring Boot, Spring MVC, Hibernate, REST APIs, Microservices</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 service-item d-flex">
+          <div class="icon flex-shrink-0"><i class="bi bi-database" style="color: #ffa76e;"></i></div>
+          <div>
+            <h4 class="title">API Design & Development</h4>
+            <p class="description">Creating RESTful APIs with proper documentation, versioning, and security practices.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 service-item d-flex">
+          <div class="icon flex-shrink-0"><i class="bi bi-search" style="color: #e80368;"></i></div>
+          <div>
+            <h4 class="title">Search Implementation</h4>
+            <p class="description">Integrating search functionality using Solr for efficient data retrieval.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 service-item d-flex">
+          <div class="icon flex-shrink-0"><i class="bi bi-gear" style="color: #ffbb2c;"></i></div>
+          <div>
+            <h4 class="title">System Architecture</h4>
+            <p class="description">Designing software architecture that is scalable, maintainable, and follows best practices.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon flex-shrink-0"><i class="bi bi-laptop"></i></div>
+          <div>
+            <h4 class="title">Frontend Development</h4>
+            <p class="description">ReactJS, JavaScript (ES6+), HTML5, CSS3, jQuery</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
+          <div class="icon flex-shrink-0"><i class="bi bi-cloud"></i></div>
+          <div>
+            <h4 class="title">Cloud & DevOps</h4>
+            <p class="description">AWS (EC2, S3, RDS), Docker, Kubernetes, NGINX, CI/CD</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="400">
+          <div class="icon flex-shrink-0"><i class="bi bi-database"></i></div>
+          <div>
+            <h4 class="title">Database</h4>
+            <p class="description">MySQL, PostgreSQL, MongoDB</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
+          <div class="icon flex-shrink-0"><i class="bi bi-git"></i></div>
+          <div>
+            <h4 class="title">Version Control</h4>
+            <p class="description">Git, GitHub, GitLab</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="600">
+          <div class="icon flex-shrink-0"><i class="bi bi-gear"></i></div>
+          <div>
+            <h4 class="title">Other Tools</h4>
+            <p class="description">Maven, Jenkins, IntelliJ IDEA, Postman, Redis</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section light-background">
+      <!-- Section Title -->
+      <div class="container section-title" >
+        <h2>Achievements</h2>
+        <p style="text-align: left;">
+          Some of my recent projects and notable work that demonstrate my skills in 
+          <strong>Java, Spring Boot, ReactJS</strong>, and <strong>full-stack development</strong>.  
+          These include production-grade applications, cloud-deployed solutions, and impactful projects that highlight my problem-solving and technical expertise.
+        </p>
+      </div><!-- End Section Title -->
+
+
+      <div class="container">
+        <div class="row gy-4 portfolio-container">
+          <div class="col-lg-4 col-md-6 portfolio-item">
+            <div class="portfolio-wrap">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23173b6c'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='24' fill='white'%3EKanthasth 2.0%3C/text%3E%3C/svg%3E" class="img-fluid" alt="Kanthasth 2.0">
+              <!-- <div class="portfolio-info">
+                <h4>Kanthasth 2.0</h4>
+                <p>Government Translation Platform</p>
+              </div> -->
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item">
+            <div class="portfolio-wrap">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23149ddd'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='24' fill='white'%3EE-commerce API%3C/text%3E%3C/svg%3E" class="img-fluid" alt="E-commerce API">
+              <!-- <div class="portfolio-info">
+                <h4>E-commerce Backend</h4>
+                <p>Spring Boot REST API</p>
+              </div> -->
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item">
+            <div class="portfolio-wrap">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23040b14'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='24' fill='white'%3ETask Management App%3C/text%3E%3C/svg%3E" class="img-fluid" alt="Task Management App">
+              <!-- <div class="portfolio-info">
+                <h4>Task Manager</h4>
+                <p>React & Spring Boot Application</p>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Portfolio Section -->
+
+    <section id="portfolio" class="portfolio section ">
+      <div class="container section-title" data-aos="fade-up">
+  <h2>Experience</h2>
+  <p>
+    Over the past year, I have contributed to several key government and enterprise-level projects, focusing on 
+    <strong>Java Backend, Spring Boot, ReactJS, and Cloud/DevOps</strong>. Below are some of the notable projects:
+  </p>
+</div>
+
+<div class="container" data-aos="fade-up" data-aos-delay="200">
+
+  <div class="experience-item" >
+  <h2><a href="https://bharati.rajbhasha.gov.in/" target="_blank" >Kanthasth 3.0</a></h2>
+  <p>
+      Worked on the latest version of <strong>Kanthasth</strong> — a flagship translation system by the Ministry of Home Affairs aimed at improving translation efficiency across government departments.  
+      My contributions included:  
+    </p>
+  <div style="margin-left: 4%;">
+    
+    <ul >
+      <li>Backend development using <strong>Java, Spring Boot, and Hibernate</strong> for building scalable, production-grade APIs.</li>
+      <li>Integrating and optimizing <strong>full-text search functionality using Solr</strong> for faster and accurate translation retrieval.</li>
+      <li>Developing a <strong>translation feedback tool</strong> to allow users to submit feedback on machine translations and improve quality.</li>
+      <li>Creating a <strong>domain term extraction tool</strong> for processing Excel uploads, highlighting key terms, and maintaining domain-specific glossaries.</li>
+      <li>Processing various file formats (<strong>ODT, DOCX, PDF</strong>) while retaining formatting, bold text, spaces, and image positions.</li>
+      <li>Collaborating continuously with the <strong>Rajbhasha department</strong> to implement suggestions, resolve queries, and enhance system usability.</li>
+      <li>Implementing <strong>real-time speech-to-text integration</strong> for translating live input while preserving incremental changes efficiently.</li>
+      <li>Ensuring <strong>production deployment stability</strong>, performance optimization, and secure server operations.</li>
+      <li>Worked on <strong>JWT-based authentication, session management, and multi-threaded concurrency</strong> for secure and efficient operations.</li>
+    </ul>
+    <p>
+      Overall, my work contributed to making Kanthasth 3.0 more efficient, user-friendly, and robust, significantly improving translation workflows for government users.
+    </p>
+  </div>
+</div>
+
+  <!-- <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/app-1.jpg" style="height: 250px;" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>App 1</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p> 
+                  <a href="assets/img/portfolio/app-1.jpg" title="App 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/product-1.jpg"  style="height: 250px;" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                   <h4>Product 1</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p> 
+                  <a href="assets/img/portfolio/product-1.jpg" title="Product 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/books-3.jpg"  style="height: 250px;" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                   <h4>Books 3</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p> 
+                  <a href="assets/img/portfolio/books-3.jpg" title="Branding 3" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div> -->
+
+  
+  <br/><br/>
+  <div class="experience-item" style="margin-left: 20px;">
+  <h2><a href="https://hindishabdsindhu.rajbhasha.gov.in/" target="_blank">Hindi Shabd Sindhu</a></h2> 
+  <p>
+    Contributed to <strong>Hindi Shabd Sindhu</strong> — a comprehensive lexical and terminology management system by the Ministry of Home Affairs, 
+    designed to support linguistic resources and improve consistency in government translations.  
+    My responsibilities included:
+  </p>
+  <div style="margin-left: 4%;">
+    <ul>
+    <li>Developed <strong>backend modules in Java and Spring Boot</strong> for efficient handling of large lexical datasets.</li>
+    <li>Implemented <strong>search and retrieval features</strong> to provide fast and accurate access to terms and glossaries.</li>
+    <li>Integrated <strong>domain-specific terminology</strong> to standardize official communication and translation processes.</li>
+    <li>Worked on <strong>import/export functionality</strong> to process Excel and structured data formats seamlessly.</li>
+    <li>Collaborated with linguistic experts from the <strong>Rajbhasha department</strong> to ensure accuracy and usability of the system.</li>
+    <li>Optimized <strong>database queries and indexing</strong> for handling large volumes of terms efficiently.</li>
+    <li>Contributed to the <strong>deployment and testing</strong> of the system in production environments for government users.</li>
+  </ul>
+  <p>
+    This project played a crucial role in enhancing the availability of linguistic resources and supported 
+    the broader vision of promoting Hindi in official communication.
+  </p>
+  </div>
+</div>
+
+
+</div>
+
+
+      <!-- <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/app-1.jpg"  style="height: 250px;" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>App 1</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/portfolio/app-1.jpg" title="App 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/product-1.jpg"  style="height: 250px;" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Product 1</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/portfolio/product-1.jpg" title="Product 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/books-3.jpg"  style="height: 250px;" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Books 3</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/portfolio/books-3.jpg" title="Branding 3" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div> -->
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Testimonials</h2>
+<p>
+  Here’s what colleagues, mentors, and clients have to say about my work, 
+  highlighting my technical expertise, problem-solving approach, and dedication as a developer.
+</p>
+
+      </div><!-- End Section Title -->
+
+        <div class="container" style="display:flex; flex-wrap:wrap; justify-content:center; gap:30px;">
+          <div style="background:#fff; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08); padding:24px; max-width:320px; text-align:center;">
+            <p style="font-style:italic; color:#173b6c; margin-bottom:16px;">
+              <i class="bi bi-quote quote-icon-left" style="color:#149ddd;"></i>
+              Shubham is an exceptional full-stack developer with deep expertise in Java and Spring Boot. His ability to design scalable backend systems while also delivering clean, modern frontend solutions makes him a rare talent.
+              <i class="bi bi-quote quote-icon-right" style="color:#149ddd;"></i>
+            </p>
+            <img src="assets/img/testimonials/vipin.jpg" style="width:64px; height:64px; border-radius:50%; margin-bottom:8px;" alt="">
+            <h3 style="margin:0; color:#173b6c; font-size:20px;">Vipin Kumar</h3>
+            <h4 style="margin:0; color:#149ddd; font-size:16px;">SDE-II @ Kotak</h4>
+          </div>
+          <div style="background:#fff; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08); padding:24px; max-width:320px; text-align:center;">
+            <p style="font-style:italic; color:#173b6c; margin-bottom:16px;">
+              <i class="bi bi-quote quote-icon-left" style="color:#149ddd;"></i>
+              Working with Shubham was a pleasure. He has a strong problem-solving mindset and consistently delivers production-ready code. His contributions to Kanthasth 3.0 greatly improved performance and usability
+              <i class="bi bi-quote quote-icon-right" style="color:#149ddd;"></i>
+            </p>
+            <img src="assets/img/testimonials/chaudhary.jpg" style="width:64px; height:64px; border-radius:50%; margin-bottom:8px;" alt="">
+            <h3 style="margin:0; color:#173b6c; font-size:20px;">Shubham Chaudhary</h3>
+            <h4 style="margin:0; color:#149ddd; font-size:16px;">SDE @ Microsoft</h4>
+          </div>
+          <div style="background:#fff; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08); padding:24px; max-width:320px; text-align:center;">
+            <p style="font-style:italic; color:#173b6c; margin-bottom:16px;">
+              <i class="bi bi-quote quote-icon-left" style="color:#149ddd;"></i>
+              Shubham combines technical skills with creativity. From building robust APIs to integrating complex search features, he brings solutions that are both efficient and user-friendly. He is a dependable developer who always goes the extra mile.
+              <i class="bi bi-quote quote-icon-right" style="color:#149ddd;"></i>
+            </p>
+            <img src="assets/img/testimonials/aditya.jpg" style="width:64px; height:64px; border-radius:50%; margin-bottom:8px;" alt="">
+            <h3 style="margin:0; color:#173b6c; font-size:20px;">Aditya Sapate</h3>
+            <h4 style="margin:0; color:#149ddd; font-size:16px;">SDE-II @ Incubyte</h4>
+          </div>
+          <div style="background:#fff; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08); padding:24px; max-width:320px; text-align:center;">
+            <p style="font-style:italic; color:#173b6c; margin-bottom:16px;">
+              <i class="bi bi-quote quote-icon-left" style="color:#149ddd;"></i>
+              I was impressed with Shubham’s ability to quickly grasp complex requirements and turn them into working solutions. His work on integrating Solr search and file processing was critical to our success.
+              <i class="bi bi-quote quote-icon-right" style="color:#149ddd;"></i>
+            </p>
+            <img src="assets/img/testimonials/Pratik.jpg" style="width:64px; height:64px; border-radius:50%; margin-bottom:8px;" alt="">
+            <h3 style="margin:0; color:#173b6c; font-size:20px;">Pratik Deshbratar</h3>
+            <h4 style="margin:0; color:#149ddd; font-size:16px;">Developer @ Salesforce</h4>
+          </div>
+          <div style="background:#fff; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08); padding:24px; max-width:320px; text-align:center;">
+            <p style="font-style:italic; color:#173b6c; margin-bottom:16px;">
+              <i class="bi bi-quote quote-icon-left" style="color:#149ddd;"></i>
+              Shubham has a rare mix of backend mastery and frontend finesse. He not only builds reliable systems but also ensures the end-user experience is seamless. Any team would be lucky to have him.
+              <i class="bi bi-quote quote-icon-right" style="color:#149ddd;"></i>
+            </p>
+            <img src="assets/img/testimonials/aditya.jpg" style="width:64px; height:64px; border-radius:50%; margin-bottom:8px;" alt="">
+            <h3 style="margin:0; color:#173b6c; font-size:20px;">John Larson</h3>
+            <h4 style="margin:0; color:#149ddd; font-size:16px;">Entrepreneur</h4>
+          </div>
+        </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="container section-title" style="text-align:center; padding-bottom:30px;">
+        <h2 style="font-size:32px; font-weight:bold; text-transform:uppercase; margin-bottom:20px; color:#173b6c;">Contact</h2>
+      <p style="color:#272829;">
+  Feel free to reach out for collaboration, project discussions, or any opportunities. 
+  I’m always open to connecting and exploring new ideas.
+</p>
+  
+      </div>
+      <div class="container" style="display:flex; flex-wrap:wrap; gap:30px;">
+        <div style="flex:1 1 40%; min-width:280px;">
+          <div style="background:#fff; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08); padding:24px;">
+            <div style="margin-bottom:18px; display:flex; align-items:center;"><i class="bi bi-geo-alt" style="font-size:20px; color:#149ddd; margin-right:12px;"></i><div><h3 style="margin:0; color:#173b6c; font-size:18px;">Address</h3><p style="margin:0; color:#5c5c5c;">Aundh, Pune, Maharastra 411007</p></div></div>
+            <div style="margin-bottom:18px; display:flex; align-items:center;"><i class="bi bi-telephone" style="font-size:20px; color:#149ddd; margin-right:12px;"></i><div><h3 style="margin:0; color:#173b6c; font-size:18px;">Call Us</h3><p style="margin:0; color:#5c5c5c;">+1 866 872 5230</p></div></div>
+            <div style="margin-bottom:18px; display:flex; align-items:center;"><i class="bi bi-envelope" style="font-size:20px; color:#149ddd; margin-right:12px;"></i><div><h3 style="margin:0; color:#173b6c; font-size:18px;">Email Us</h3><p style="margin:0; color:#5c5c5c;">shubhamtidke96@gmail.com</p></div></div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.47040688425!2d73.8204706733523!3d18.552819368191994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf63617aaaab%3A0x7546fc23d0608478!2sScience%20and%20Technology%20Park%2C%20Pune!5e0!3m2!1sen!2sin!4v1757910269336!5m2!1sen!2sin" frameborder="0" style="border:0; width:100%; height:180px; border-radius:8px;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+        <div style="flex:1 1 55%; min-width:320px;">
+          <form id="contact-form" style="background:#fff; padding:24px; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,0.08);" autocomplete="off">
+            <div style="display:flex; flex-wrap:wrap; gap:16px;">
+              <div style="flex:1 1 45%; min-width:180px;">
+                <label for="name-field" style="display:block; margin-bottom:6px; color:#173b6c;">Your Name</label>
+                <input type="text" name="name" id="name-field" style="width:100%; padding:8px; border-radius:4px; border:1px solid #eaeaea; margin-bottom:12px;" required>
+              </div>
+              <div style="flex:1 1 45%; min-width:180px;">
+                <label for="email-field" style="display:block; margin-bottom:6px; color:#173b6c;">Your Email</label>
+                <input type="email" name="email" id="email-field" style="width:100%; padding:8px; border-radius:4px; border:1px solid #eaeaea; margin-bottom:12px;" required>
+              </div>
+              <div style="flex:1 1 100%;">
+                <label for="subject-field" style="display:block; margin-bottom:6px; color:#173b6c;">Subject</label>
+                <input type="text" name="subject" id="subject-field" style="width:100%; padding:8px; border-radius:4px; border:1px solid #eaeaea; margin-bottom:12px;" required>
+              </div>
+              <div style="flex:1 1 100%;">
+                <label for="message-field" style="display:block; margin-bottom:6px; color:#173b6c;">Message</label>
+                <textarea name="message" id="message-field" rows="6" style="width:100%; padding:8px; border-radius:4px; border:1px solid #eaeaea; margin-bottom:12px;" required></textarea>
+              </div>
+              <div style="flex:1 1 100%; text-align:center;">
+                <div id="form-status" style="margin-bottom:10px; color:#149ddd; font-weight:600;"></div>
+                <button type="submit" style="background:#149ddd; color:#fff; border:none; padding:10px 24px; border-radius:4px; font-size:16px; cursor:pointer;">Send Message</button>
+              </div>
+            </div>
+          </form>
+          <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+          <script>
+            (function(){
+              emailjs.init("YOUR_USER_ID"); // Replace with your EmailJS User ID
+            })();
+
+            document.getElementById('contact-form').addEventListener('submit', function(e) {
+              e.preventDefault();
+              var status = document.getElementById('form-status');
+              status.textContent = 'Sending...';
+
+              emailjs.sendForm('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', this)
+                .then(function() {
+                  status.textContent = 'Your message has been sent. Thank you!';
+                  document.getElementById('contact-form').reset();
+                }, function(error) {
+                  status.textContent = 'Oops! Something went wrong: ' + error.text;
+                });
+            });
+          </script>
+
+        </div>
+      </div>
+
+    
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Shubham Tidke</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        Designed with <i class="bi bi-heart" style="color: #e80368;"></i> by Shubham Tidke
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple JavaScript for the typed effect in the hero section
+    document.addEventListener('DOMContentLoaded', function() {
+      const typedElement = document.querySelector('.typed');
+      if (typedElement) {
+        const typedItems = typedElement.getAttribute('data-typed-items').split(',');
+        let currentItem = 0;
+        
+        function typeNext() {
+          const currentText = typedItems[currentItem];
+          typedElement.textContent = '';
+          let i = 0;
+          
+          function typeChar() {
+            if (i < currentText.length) {
+              typedElement.textContent += currentText.charAt(i);
+              i++;
+              setTimeout(typeChar, 100);
+            } else {
+              setTimeout(eraseText, 2000);
+            }
+          }
+          
+          function eraseText() {
+            if (typedElement.textContent.length > 0) {
+              typedElement.textContent = typedElement.textContent.slice(0, -1);
+              setTimeout(eraseText, 50);
+            } else {
+              currentItem = (currentItem + 1) % typedItems.length;
+              setTimeout(typeNext, 500);
+            }
+          }
+          
+          typeChar();
+        }
+        
+        typeNext();
+      }
+      
+      // Mobile navigation toggle
+      const mobileNavToggle = document.querySelector('.mobile-nav-toggle');
+      const topNavMenu = document.querySelector('.top-navmenu');
+      
+      if (mobileNavToggle && topNavMenu) {
+        mobileNavToggle.addEventListener('click', function() {
+          topNavMenu.classList.toggle('active');
+        });
+      }
+      
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          
+          const targetId = this.getAttribute('href');
+          if (targetId === '#') return;
+          
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            // Close mobile menu if open
+            if (topNavMenu.classList.contains('active')) {
+              topNavMenu.classList.remove('active');
+            }
+            
+            window.scrollTo({
+              top: targetElement.offsetTop - 70,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+
+</html>
